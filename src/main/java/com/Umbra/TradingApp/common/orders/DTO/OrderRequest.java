@@ -12,7 +12,7 @@ import java.math.BigDecimal;
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
-public class BuyOrderRequest {
+public class OrderRequest {
 
     @NotBlank
     private String symbol;
